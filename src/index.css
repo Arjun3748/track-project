@@ -1,0 +1,71 @@
+:root {
+  --bg: #08110d;
+  --bg-elev: #0e1a14;
+  --surface: rgba(18, 36, 28, 0.72);
+  --surface-solid: #12241c;
+  --line: rgba(184, 230, 205, 0.12);
+  --text: #e7f3eb;
+  --muted: #8aa394;
+  --faint: #5c7366;
+  --accent: #3ee0b4;
+  --accent-2: #f4b942;
+  --accent-3: #7aa7ff;
+  --danger: #ff7a7a;
+  --ok: #3ee0b4;
+  --warn: #f4b942;
+  --shadow: 0 24px 60px rgba(0, 0, 0, 0.35);
+  --radius: 18px;
+  --sans: 'Outfit', system-ui, sans-serif;
+  --display: 'Fraunces', Georgia, serif;
+  color-scheme: dark;
+}
+
+[data-theme='light'] {
+  --bg: #f3f6f2;
+  --bg-elev: #ffffff;
+  --surface: rgba(255, 255, 255, 0.78);
+  --surface-solid: #ffffff;
+  --line: rgba(16, 40, 28, 0.1);
+  --text: #122018;
+  --muted: #5d7266;
+  --faint: #8a9b90;
+  --shadow: 0 18px 40px rgba(18, 40, 28, 0.08);
+  color-scheme: light;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  min-height: 100%;
+}
+
+body {
+  font-family: var(--sans);
+  background: var(--bg);
+  color: var(--text);
+  letter-spacing: 0.01em;
+}
+
+button,
+input,
+select,
+textarea {
+  font-family: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+a {
+  color: inherit;
+}
+
+::selection {
+  background: rgba(62, 224, 180, 0.28);
+}
