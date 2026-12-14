@@ -1,16 +1,125 @@
-# React + Vite
+# Track – Web Application
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## 1. Project Description
 
-Currently, two official plugins are available:
+Track is a web application developed to provide a user-friendly interface for its intended tracking-related functionality. The application is built using React and modern frontend technologies.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 2. Features and Functionality
 
-## React Compiler
+- User-friendly and responsive interface.
+- Interactive UI components.
+- Modern frontend design.
+- Organized and reusable React components.
+- [Add your actual project features here.]
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 3. Technologies Used
 
-## Expanding the ESLint configuration
+- **Frontend:** React.js, JavaScript
+- **Styling:** CSS3
+- **Development Tool:** Vite
+- **Version Control:** Git and GitHub
+- **AI Development Assistant:** Code0
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 4. Application Architecture
+
+The application follows a component-based frontend architecture.
+
+```text
+Track/
+│
+├── public/
+├── src/
+│   ├── assets/
+│   ├── App.css
+│   ├── App.jsx
+│   ├── index.css
+│   └── main.jsx
+│
+├── index.html
+├── package.json
+├── vite.config.js
+└── README.md
+```
+
+- **main.jsx:** Entry point of the React application.
+- **App.jsx:** Main application component.
+- **App.css:** Application-specific styling.
+- **index.css:** Global styling.
+- **assets:** Stores application images and other assets.
+- **public:** Stores public static resources.
+
+## 5. Setup and Installation
+
+### Prerequisites
+
+- Node.js
+- npm
+- Git
+
+### Clone the repository
+
+```bash
+git clone YOUR_GITHUB_REPOSITORY_URL
+```
+
+### Navigate to the project directory
+
+```bash
+cd track-project
+```
+
+### Install dependencies
+
+```bash
+npm install
+```
+
+## 6. Run the Application
+
+Start the development server:
+
+```bash
+npm run dev
+```
+
+Open the local URL displayed in your terminal, usually:
+
+```text
+http://localhost:5173
+```
+
+## 7. Screenshots and Demonstration
+
+### Application Screenshots
+
+Add screenshots of the actual application here.
+
+Example:
+
+```markdown
+![Track Application](screenshots/homepage.png)
+```
+
+### Demo
+
+Add your application demonstration video link here, if available.
+
+## 8. AI Development Experience – Code0
+
+Code0 was used as an AI development assistant during the development of the Track project.
+
+It helped with development activities, improving the user interface, understanding code, and resolving development issues.
+
+### Specific Tasks Performed Using Code0
+
+1. **UI Development:** Used Code0 to assist with creating and improving application interface components.
+2. **Code Generation:** Used Code0 to assist in generating React component code.
+3. **Styling:** Used Code0 to improve CSS styling and layout.
+4. **Debugging:** Used Code0 to identify and resolve development errors.
+5. **Code Improvement:** Used Code0 to review and improve existing code.
+
+*Note: Update these tasks to reflect the actual work you performed using Code0.*
+
+## 9. Conclusion
+
+Track demonstrates the development of a modern frontend application using React.js and Vite, with AI-assisted development support through Code0.
